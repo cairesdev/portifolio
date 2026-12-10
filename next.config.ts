@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // Com a raiz em [lang], o 404 de endereços inexistentes precisa de um documento próprio.
+  experimental: { globalNotFound: true },
   turbopack: {
     rules: {
       "*.css": {

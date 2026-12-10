@@ -1,0 +1,10 @@
+cairesdev.cloud {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy web:3000
+}
+
+# Precisa de um registro DNS para www; sem ele, remova este bloco.
+www.cairesdev.cloud {
+	redir https://cairesdev.cloud{uri} permanent
+}

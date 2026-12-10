@@ -23,6 +23,8 @@ export function pageMetadata(lang: Locale, path: string, title?: string, descrip
       description: description ?? meta.description,
       url: `/${lang}${path}`,
       locale: htmlLang[lang],
+      // Definir `openGraph` substitui a imagem do arquivo opengraph-image, então ela é citada aqui.
+      images: [{ url: `/${lang}/opengraph-image`, width: 1200, height: 630, alt: meta.title }],
     },
   };
 }

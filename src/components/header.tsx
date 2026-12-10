@@ -43,9 +43,11 @@ export function Header({ lang }: { lang: Locale }) {
         <div className="hidden xl:block">
           <CommandMenu commands={commands} copy={t.commands} />
         </div>
-        <Link href={talk.href} className={`hidden xl:inline-flex ${buttonClass("primary")}`}>
-          {talk.label}
-        </Link>
+        <div className="hidden xl:block">
+          <Link href={talk.href} className={buttonClass("primary")}>
+            {talk.label}
+          </Link>
+        </div>
         <div className="xl:hidden">
           <MobileMenu links={links} talk={talk} labels={t.nav} />
         </div>

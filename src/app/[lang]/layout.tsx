@@ -12,6 +12,9 @@ const anton = Anton({ variable: "--font-anton", subsets: ["latin"], weight: "400
 
 export const viewport: Viewport = { themeColor: "#161616" };
 
+// Todas as páginas saem prontas do build; outro valor no lugar do idioma é 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }

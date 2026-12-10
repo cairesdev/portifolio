@@ -1,6 +1,7 @@
 # cairesdev.cloud
 
-Portfólio em Next.js, em português, inglês e espanhol.
+Portfólio em Next.js, em português, inglês e espanhol, publicado na Cloudflare Workers
+com o adaptador OpenNext.
 
 ## Rodar no computador
 
@@ -9,7 +10,7 @@ npm install
 npm run dev
 ```
 
-Abra http://localhost:3000.
+Abra http://localhost:3000. Para testar como vai rodar na Cloudflare, use `npm run preview`.
 
 ## Onde mexer
 
@@ -20,27 +21,31 @@ Abra http://localhost:3000.
 | Componentes e formas animadas | `src/components/` |
 | Cores e animações | `src/app/globals.css` |
 | Redes sociais e endereço do site | `src/lib/site.ts` |
+| Redirecionamento de idioma | `next.config.ts` |
+| Configuração da Cloudflare | `wrangler.jsonc` e `open-next.config.ts` |
 
 ## Currículo
 
 Os botões "Baixar currículo" só aparecem quando existe `public/curriculo.pdf`. O arquivo fica
-público: use uma versão sem telefone, e-mail e endereço. Depois de adicionar, gere o build de novo.
+público: use uma versão sem telefone, e-mail e endereço. Depois de adicionar, publique de novo.
 
 ## Formulário de contato
 
-Copie `.env.example` para `.env` e preencha os dados de SMTP. Sem eles, o formulário avisa que
-está indisponível e nada é enviado.
+Envia por SMTP. No computador, copie `.env.example` para `.env` e preencha. Sem os dados, o
+formulário avisa que está indisponível e nada é enviado.
 
-## Publicar no servidor
+Na Cloudflare, cadastre `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` e `CONTACT_TO` como
+Secrets em Workers & Pages → `portifolio-cairesdev` → Settings → Variables and Secrets.
+Use a porta 465 (a porta 25 é bloqueada) e envie uma mensagem de teste depois de publicar.
 
-1. No DNS, aponte `cairesdev.cloud` (e `www`) para o IP do servidor.
-2. Libere as portas 80 e 443.
-3. Copie o projeto, crie o `.env` e rode:
+## Publicar na Cloudflare
 
-```bash
-docker compose up -d --build
-```
+Em Settings → Build do Worker:
 
-O Caddy emite o certificado HTTPS sozinho. Se o servidor já tiver um proxy reverso, remova o
-serviço `caddy` do `docker-compose.yml` e aponte o seu proxy para a porta 3000 do serviço `web`.
-O limite de envios do formulário usa o cabeçalho `X-Forwarded-For` enviado pelo proxy.
+| Campo | Valor |
+|---|---|
+| Build command | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx opennextjs-cloudflare deploy` |
+
+O nome em `wrangler.jsonc` precisa ser igual ao do Worker. Cada envio para a `main` publica uma
+nova versão. Para usar o domínio, adicione `cairesdev.cloud` em Settings → Domains & Routes.

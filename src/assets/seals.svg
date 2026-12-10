@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="16" viewBox="0 0 40 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="selos" clip-path="url(#clip0_0_95)">
+<path id="Polygon" d="M6 0L12 8L6 16L0 8L6 0Z" fill="#FA681D"/>
+<path id="Polygon_2" d="M20 0L26 8L20 16L14 8L20 0Z" fill="#F9FBFF"/>
+<path id="Polygon_3" d="M34 0L40 8L34 16L28 8L34 0Z" fill="#7F7F7F"/>
+</g>
+<defs>
+<clipPath id="clip0_0_95">
+<rect width="40" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

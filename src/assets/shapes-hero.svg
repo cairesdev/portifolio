@@ -1,0 +1,27 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="812" viewBox="0 0 1440 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="fundo vivo (formas)" clip-path="url(#clip0_0_81)">
+<circle id="brilho" cx="216" cy="788.2" r="504" fill="url(#paint0_radial_0_81)"/>
+<circle id="brilho_2" cx="1288.8" cy="193" r="396" fill="url(#paint1_radial_0_81)"/>
+<circle id="anel" opacity="0.05" cx="50" cy="60" r="148" stroke-width="44" stroke="#F9FBFF"/>
+<circle id="anel_2" opacity="0.1" cx="1330" cy="280" r="219.5" stroke="#F9FBFF"/>
+<circle id="anel_3" opacity="0.35" cx="1330" cy="280" r="139.25" stroke-width="1.5" stroke="#FA681D"/>
+<rect id="m&#195;&#179;dulo" opacity="0.9" x="1250" y="70" width="92" height="92" rx="22.08" transform="rotate(-18 1250 70)" fill="#FA681D"/>
+<path id="m&#195;&#179;dulo_2" opacity="0.5" d="M110.257 154.328L141.539 162.127C149.111 164.015 153.719 171.684 151.831 179.256L144.031 210.538C142.143 218.11 134.475 222.718 126.903 220.83L95.6203 213.03C88.0483 211.143 83.4405 203.474 85.3284 195.902L93.1279 164.619C95.0158 157.047 102.685 152.44 110.257 154.328Z" stroke-width="1.5" stroke="#FA681D"/>
+<rect id="m&#195;&#179;dulo_3" opacity="0.16" x="259.2" y="81.2" width="28" height="28" rx="6.72" transform="rotate(-40 259.2 81.2)" fill="#F9FBFF"/>
+<path id="m&#195;&#179;dulo_4" opacity="0.12" d="M1323.1 696.181L1395.42 725.401C1413.47 732.693 1422.19 753.238 1414.9 771.289L1385.68 843.609C1378.38 861.659 1357.84 870.38 1339.79 863.087L1267.47 833.868C1249.42 826.575 1240.7 806.03 1247.99 787.98L1277.21 715.66C1284.5 697.609 1305.05 688.888 1323.1 696.181Z" stroke-width="1.5" stroke="#F9FBFF"/>
+<rect id="m&#195;&#179;dulo_5" opacity="0.1" x="1094.4" y="406" width="40" height="40" rx="9.6" transform="rotate(-32 1094.4 406)" fill="#F9FBFF"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_81" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(216 788.2) scale(504)">
+<stop stop-color="#FA691C" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#FA691C" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_81" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1288.8 193) scale(396)">
+<stop stop-color="#FA691C" stop-opacity="0.12"/>
+<stop offset="1" stop-color="#FA691C" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_0_81">
+<rect width="1440" height="812" fill="white"/>
+</clipPath>
+</defs>
+</svg>

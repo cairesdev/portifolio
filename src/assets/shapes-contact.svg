@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="520" viewBox="0 0 1440 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="fundo vivo (formas)" clip-path="url(#clip0_0_25)">
+<circle id="brilho" cx="1188" cy="240" r="396" fill="url(#paint0_radial_0_25)"/>
+<circle id="anel" opacity="0.35" cx="1360" cy="50" r="119.25" stroke-width="1.5" stroke="#FA681D"/>
+<circle id="anel_2" opacity="0.06" cx="30" cy="480" r="95" stroke-width="30" stroke="#F9FBFF"/>
+<path id="m&#195;&#179;dulo" opacity="0.16" d="M729.182 27.0992L748.467 19.3073C752.999 17.4764 758.157 19.6658 759.988 24.1977L767.78 43.4831C769.611 48.0149 767.422 53.173 762.89 55.0039L743.604 62.7957C739.072 64.6267 733.914 62.4372 732.083 57.9054L724.292 38.62C722.461 34.0882 724.65 28.9301 729.182 27.0992Z" stroke-width="1.5" stroke="#F9FBFF"/>
+<rect id="m&#195;&#179;dulo_2" opacity="0.8" x="1320" y="440" width="52" height="52" rx="12.48" transform="rotate(18 1320 440)" fill="#FA681D"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1188 240) scale(396)">
+<stop stop-color="#FA691C" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#FA691C" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_0_25">
+<rect width="1440" height="520" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,3 +1,0 @@
-# Arquivos com hash no nome podem ficar no cache do navegador para sempre.
-/_next/static/*
-  Cache-Control: public,max-age=31536000,immutable

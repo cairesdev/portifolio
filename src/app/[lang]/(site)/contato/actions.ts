@@ -7,7 +7,7 @@ import { toSubject, type ContactState, type ContactValues } from "@/lib/contact"
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;
 
-// Limite por IP em memória. Na Cloudflare cada instância conta à parte, então é só uma primeira barreira.
+// Limite por IP em memória: basta para um único servidor.
 const attempts = new Map<string, number[]>();
 
 function isRateLimited(ip: string) {
@@ -49,9 +49,8 @@ export async function sendMessage(_previous: ContactState, form: FormData): Prom
     return fail("invalid");
   }
 
-  // Cabeçalho preenchido pela Cloudflare com o IP do visitante.
-  const ip = (await headers()).get("cf-connecting-ip") ?? "local";
-  if (isRateLimited(ip)) return fail("rate");
+  const forwarded = (await headers()).get("x-forwarded-for") ?? "";
+  if (isRateLimited(forwarded.split(",").pop()?.trim() || "local")) return fail("rate");
 
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, CONTACT_TO } = process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !CONTACT_TO) {
